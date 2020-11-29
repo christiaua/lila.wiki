@@ -50,8 +50,8 @@ Remove non applicable sections for each pull request.
 ⚙️ Refactoring
 - (list of technical tasks done by this PR. Basically they are non functional and non-fixes tasks you wish to highlight).
 
-🧪 How to test ?
-(some context for the reviewer, steps to reproduce a bug, etc.)
+🧪 How to test
+- (some context for the reviewer, steps to reproduce a bug, etc.)
 ```
 
 ## Commit message
@@ -75,7 +75,7 @@ Add a button allowing the user to toggle the color palette. Currently, this feat
 
 ## Stale branches
 
-Branches which have not been updated in the past year are considered stale. This avoids clutter in the repository. If the given feature that you are working on will be postponed, consider rebasing the branch if it’ll be done in the future. Otherwise, if no commits have been pushed to the branch within a year, the following script ran once a month will delete your stale branch.
+Branches which have not been updated in the last 12 months are considered stale, this timeframe can be updated to better suit lila's workflow. This avoids clutter in the repository. If the given feature that you are working on will be postponed, consider rebasing the branch if it’ll be done in the future. Otherwise, if no commits have been pushed to the branch within a year, the following script ran once a month will delete your stale branch.
 
 Usage:
 
